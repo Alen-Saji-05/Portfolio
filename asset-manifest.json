@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "./static/css/main.0453947f.css",
+    "main.js": "./static/js/main.c3d1ab35.js",
+    "static/js/206.3b243fed.chunk.js": "./static/js/206.3b243fed.chunk.js",
+    "static/media/bg-light.png": "./static/media/bg-light.bac0efb485244a522981.png",
+    "static/media/bg-dark.png": "./static/media/bg-dark.f420c6b8458af72de935.png",
+    "static/media/avatar.jpg": "./static/media/avatar.914faf83d22e61cceeff.jpg",
+    "static/media/thumb-adsec.svg": "./static/media/thumb-adsec.535462ef57dbffa25c2eec8257281d85.svg",
+    "static/media/thumb-adip.svg": "./static/media/thumb-adip.569158dcd6ca1394e809d433a75bd9e1.svg",
+    "static/media/thumb-halluc.svg": "./static/media/thumb-halluc.41e384cc2d9ed236fc566df165dbed90.svg",
+    "static/media/thumb-ems.svg": "./static/media/thumb-ems.87f70634f880add596509232dc30f396.svg",
+    "static/media/thumb-scraper.svg": "./static/media/thumb-scraper.d838905012a0b3d035197ac8a0e51cc2.svg",
+    "static/media/thumb-hirelens.svg": "./static/media/thumb-hirelens.d52f4380984c1da9cae25331c5c4b3d6.svg",
+    "index.html": "./index.html"
+  },
+  "entrypoints": [
+    "static/css/main.0453947f.css",
+    "static/js/main.c3d1ab35.js"
+  ]
+}
